@@ -1,0 +1,123 @@
+{
+  "trackingNumber": "8329999784",
+  "kahalaIndicator": false,
+  "mailClass": "Global Express Guaranteed<SUP>&reg;</SUP>",
+  "mailClassCode": "PG",
+  "mailingDate": "2025-06-03",
+  "mailType": "IO",
+  "services": [
+    "Global Express Guaranteed<SUP>&reg;</SUP>"
+  ],
+  "serviceTypeCode": "62",
+  "status": "Transferred Through",
+  "statusCategory": "International Transit",
+  "statusSummary": "Your shipment was expedited through our shipping partner facility on June 4, 2025 at 3:18 pm and is in transit to its final destination.",
+  "servicesEligibility": {
+    "proofOfDeliveryEnabled": false,
+    "trackingProofOfDeliveryEnabled": false,
+    "RREEnabled": false
+  },
+  "trackingEvents": [
+    {
+      "eventCode": "TR",
+      "eventTimestamp": "2025-06-04T15:18",
+      "eventType": "Transferred Through"
+    },
+    {
+      "eventCode": "TR",
+      "eventTimestamp": "2025-06-04T06:55",
+      "eventType": "Transferred Through"
+    },
+    {
+      "eventCode": "TR",
+      "eventTimestamp": "2025-06-04T06:53",
+      "eventType": "Transferred Through"
+    },
+    {
+      "eventCode": "PO",
+      "eventTimestamp": "2025-06-04T05:40",
+      "eventType": "Departing Origin"
+    },
+    {
+      "eventCode": "TR",
+      "eventTimestamp": "2025-06-04T04:38",
+      "eventType": "Transferred Through"
+    },
+    {
+      "eventCode": "PO",
+      "eventTimestamp": "2025-06-04T04:07",
+      "eventType": "Departing Origin"
+    },
+    {
+      "eventCode": "TR",
+      "eventTimestamp": "2025-06-04T03:11",
+      "eventType": "Transferred Through"
+    },
+    {
+      "eventCode": "PO",
+      "eventTimestamp": "2025-06-04T00:34",
+      "eventType": "Departing Origin"
+    },
+    {
+      "eventCode": "TR",
+      "eventTimestamp": "2025-06-03T22:57",
+      "eventType": "Transferred Through"
+    },
+    {
+      "eventCode": "PO",
+      "eventTimestamp": "2025-06-03T22:02",
+      "eventType": "Departing Origin"
+    },
+    {
+      "eventCity": "MIRABEL                  ",
+      "eventCode": "WC",
+      "eventCountry": "CANADA",
+      "eventTimestamp": "2025-06-03T18:41",
+      "eventType": "With Delivery Courier"
+    },
+    {
+      "eventCity": "MIRABEL                  ",
+      "eventCode": "CR",
+      "eventCountry": "CANADA",
+      "eventTimestamp": "2025-06-03T18:41",
+      "eventType": "Customs Clearance Process Complete"
+    },
+    {
+      "eventCode": "OH",
+      "eventTimestamp": "2025-06-03T09:59",
+      "eventType": "ON Hold"
+    },
+    {
+      "eventCity": "MIRABEL                  ",
+      "eventCode": "CR",
+      "eventCountry": "CANADA",
+      "eventTimestamp": "2025-06-03T09:59",
+      "eventType": "Customs Clearance Process Complete"
+    },
+    {
+      "eventCity": "MIRABEL                  ",
+      "eventCode": "WC",
+      "eventCountry": "CANADA",
+      "eventTimestamp": "2025-06-03T08:34",
+      "eventType": "With Delivery Courier"
+    },
+    {
+      "eventCode": "TR",
+      "eventTimestamp": "2025-06-03T07:16",
+      "eventType": "Transferred Through"
+    },
+    {
+      "eventCode": "TR",
+      "eventTimestamp": "2025-06-03T04:01",
+      "eventType": "Transferred Through"
+    },
+    {
+      "eventCode": "PO",
+      "eventTimestamp": "2025-06-03T03:50",
+      "eventType": "Departing Origin"
+    }
+  ],
+  "uniqueTrackingID": "XXXXXXXXX",
+  "statusCode": "200",
+  "accessControl": "FREE"
+}
