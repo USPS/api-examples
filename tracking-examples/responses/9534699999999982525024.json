@@ -1,0 +1,144 @@
+{
+  "trackingNumber": "9534699999999982525024",
+  "kahalaIndicator": false,
+  "mailClass": "USPS Ground Advantage<SUP>&#153;</SUP> - Retail",
+  "mailClassCode": "FC",
+  "mailingDate": "2026-10-09",
+  "mailType": "DM",
+  "services": [
+    "USPS Tracking<SUP>&#174;</SUP>",
+    "Up to $100 insurance included"
+  ],
+  "serviceTypeCode": "346",
+  "status": "Delivered, Front Door/Porch",
+  "statusCategory": "Delivered",
+  "statusSummary": "Your item was delivered at the front door or porch at 3:02 pm on October 19, 2026 in KNOXVILLE, TN 37921.",
+  "servicesEligibility": {
+    "proofOfDeliveryEnabled": false,
+    "trackingProofOfDeliveryEnabled": false,
+    "RREEnabled": false
+  },
+  "trackingEvents": [
+    {
+      "eventCity": "KNOXVILLE",
+      "eventCode": "01",
+      "eventState": "TN",
+      "eventTimestamp": "2026-10-19T15:02:45-04:00",
+      "eventType": "Delivered, Front Door/Porch",
+      "eventZIPCode": "37921",
+      "GMTTimestamp": "2026-10-19T19:02:45Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCity": "KNOXVILLE TN DISTRIBUTION CENTER",
+      "eventCode": "10",
+      "eventTimestamp": "2026-10-18T22:21:26-04:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-10-19T02:21:26Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCity": "NASHVILLE TN DISTRIBUTION CENTER",
+      "eventCode": "10",
+      "eventTimestamp": "2026-10-17T09:49:42-05:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-10-17T14:49:42Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "FAIRBURN",
+      "eventCode": "10",
+      "eventState": "GA",
+      "eventTimestamp": "2026-10-13T07:03:00-04:00",
+      "eventType": "Arrived at USPS Facility",
+      "eventZIPCode": "30213",
+      "GMTTimestamp": "2026-10-13T11:03:00Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCity": "MEMPHIS TN DISTRIBUTION CENTER",
+      "eventCode": "10",
+      "eventTimestamp": "2026-10-12T03:34:00-05:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-10-12T08:34:00Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "FAIRBURN",
+      "eventCode": "10",
+      "eventState": "GA",
+      "eventTimestamp": "2026-10-11T22:57:00-04:00",
+      "eventType": "Arrived at USPS Facility",
+      "eventZIPCode": "30213",
+      "GMTTimestamp": "2026-10-12T02:57:00Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCity": "MEMPHIS TN DISTRIBUTION CENTER",
+      "eventCode": "08",
+      "eventTimestamp": "2026-10-11T10:32:00-05:00",
+      "eventType": "Processing at USPS Facility",
+      "GMTTimestamp": "2026-10-11T15:32:00Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "MEMPHIS TN DISTRIBUTION CENTER",
+      "eventCode": "10",
+      "eventTimestamp": "2026-10-10T19:32:00-05:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-10-11T00:32:00Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "NASHVILLE TN DISTRIBUTION CENTER",
+      "eventCode": "10",
+      "eventTimestamp": "2026-10-09T23:46:00-05:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-10-10T04:46:00Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "NASHVILLE",
+      "eventCode": "07",
+      "eventState": "TN",
+      "eventTimestamp": "2026-10-09T19:12:00-05:00",
+      "eventType": "Arrived at Post Office",
+      "eventZIPCode": "37227",
+      "GMTTimestamp": "2026-10-10T00:12:00Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "MURFREESBORO",
+      "eventCode": "E1",
+      "eventState": "TN",
+      "eventTimestamp": "2026-10-09T17:33:00-05:00",
+      "eventType": "Departed USPS Facility",
+      "eventZIPCode": "37130",
+      "GMTTimestamp": "2026-10-09T22:33:00Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "MURFREESBORO",
+      "eventCode": "SF",
+      "eventState": "TN",
+      "eventTimestamp": "2026-10-09T17:25:24-05:00",
+      "eventType": "Departed Post Office",
+      "eventZIPCode": "37130",
+      "GMTTimestamp": "2026-10-09T22:25:24Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "MURFREESBORO",
+      "eventCode": "03",
+      "eventState": "TN",
+      "eventTimestamp": "2026-10-09T10:45:19-05:00",
+      "eventType": "USPS in possession of item",
+      "eventZIPCode": "37130",
+      "GMTTimestamp": "2026-10-09T15:45:19Z",
+      "GMTOffset": "-05:00"
+    }
+  ],
+  "uniqueTrackingID": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
+  "statusCode": "200",
+  "accessControl": "FREE"
+}

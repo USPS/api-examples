@@ -1,0 +1,57 @@
+{
+  "trackingNumber": "9218799999999913585111",
+  "kahalaIndicator": false,
+  "mailClass": "USPS Ground Advantage<SUP>&#153;</SUP>",
+  "mailClassCode": "FC",
+  "mailingDate": "2026-10-22",
+  "mailType": "DM",
+  "services": [
+    "Up to $100 insurance included"
+  ],
+  "serviceTypeCode": "187",
+  "status": "Missing Mail Search Request Notice",
+  "statusCategory": "Alert",
+  "statusSummary": "This is a notice to initiate a Missing Mail Search Request on your item as of 3:42 am on October 26, 2026.",
+  "servicesEligibility": {
+    "proofOfDeliveryEnabled": false,
+    "trackingProofOfDeliveryEnabled": false,
+    "RREEnabled": false
+  },
+  "trackingEvents": [
+    {
+      "eventCode": "VN",
+      "eventTimestamp": "2026-10-26T03:42:24-04:00",
+      "eventType": "Missing Mail Search Request Notice",
+      "GMTTimestamp": "2026-10-26T07:42:24Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCity": "MEBANE",
+      "eventCode": "SF",
+      "eventState": "NC",
+      "eventTimestamp": "2026-10-23T17:20:13-04:00",
+      "eventType": "Departed Post Office",
+      "eventZIPCode": "27302",
+      "GMTTimestamp": "2026-10-23T21:20:13Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCity": "MEBANE",
+      "eventCode": "03",
+      "eventState": "NC",
+      "eventTimestamp": "2026-10-23T08:57:16-04:00",
+      "eventType": "USPS in possession of item",
+      "eventZIPCode": "27302",
+      "GMTTimestamp": "2026-10-23T12:57:16Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCode": "MA",
+      "eventTimestamp": "2026-10-22",
+      "eventType": "Pre-Shipment Info Sent to USPS"
+    }
+  ],
+  "uniqueTrackingID": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
+  "statusCode": "200",
+  "accessControl": "IP_AGREEMENT"
+}
