@@ -1,0 +1,124 @@
+{
+  "trackingNumber": "LO999999999GB",
+  "kahalaIndicator": false,
+  "mailClass": "First-Class Package International Service",
+  "mailClassCode": "LC",
+  "mailingDate": "2026-04-01",
+  "mailType": "II",
+  "services": [
+    "Small Packets"
+  ],
+  "serviceTypeCode": "LO",
+  "status": "Delivered, Front Door/Porch",
+  "statusCategory": "Delivered",
+  "statusSummary": "Your item was delivered at the front door or porch at 11:42 am on April 16, 2026 in RICHLAND, WA 99354.",
+  "servicesEligibility": {
+    "proofOfDeliveryEnabled": false,
+    "trackingProofOfDeliveryEnabled": false,
+    "RREEnabled": false
+  },
+  "trackingEvents": [
+    {
+      "eventCity": "RICHLAND",
+      "eventCode": "01",
+      "eventState": "WA",
+      "eventTimestamp": "2026-04-16T11:42:45-07:00",
+      "eventType": "Delivered, Front Door/Porch",
+      "eventZIPCode": "99354",
+      "GMTTimestamp": "2026-04-16T18:42:45Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "PASCO",
+      "eventCode": "59",
+      "eventState": "WA",
+      "eventTimestamp": "2026-04-16T08:12:00-07:00",
+      "eventType": "Out for Delivery",
+      "eventZIPCode": "99301",
+      "GMTTimestamp": "2026-04-16T15:12:00Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "PASCO",
+      "eventCode": "A1",
+      "eventState": "WA",
+      "eventTimestamp": "2026-04-16T06:27:00-07:00",
+      "eventType": "Arrived at USPS Facility",
+      "eventZIPCode": "99301",
+      "GMTTimestamp": "2026-04-16T13:27:00Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "SPOKANE WA DISTRIBUTION CENTER",
+      "eventCode": "T1",
+      "eventTimestamp": "2026-04-16T04:07:00-07:00",
+      "eventType": "Departed USPS Facility",
+      "GMTTimestamp": "2026-04-16T11:07:00Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "SPOKANE WA DISTRIBUTION CENTER",
+      "eventCode": "A1",
+      "eventTimestamp": "2026-04-15T20:37:00-07:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-04-16T03:37:00Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "LOS ANGELES",
+      "eventCode": "T1",
+      "eventState": "CA",
+      "eventTimestamp": "2026-04-15T12:47:00-07:00",
+      "eventType": "Departed USPS Facility",
+      "eventZIPCode": "90045",
+      "GMTTimestamp": "2026-04-15T19:47:00Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCode": "B5",
+      "eventType": "Received by U.S. Postal Service from U.S. Customs"
+    },
+    {
+      "eventCity": "LOS ANGELES",
+      "eventCode": "10",
+      "eventState": "CA",
+      "eventTimestamp": "2026-04-03T08:11:37-07:00",
+      "eventType": "Arrived at USPS Facility",
+      "eventZIPCode": "90045",
+      "GMTTimestamp": "2026-04-03T15:11:37Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCode": "CI",
+      "eventType": "Inbound Into Customs"
+    },
+    {
+      "eventCity": "BELL GARDENS",
+      "eventCode": "AR",
+      "eventTimestamp": "2026-04-03T07:41:00-07:00",
+      "eventType": "Processed Through USPS Facility",
+      "GMTTimestamp": "2026-04-03T14:41:00Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCode": "NP",
+      "eventType": "Origin Post is Preparing Shipment"
+    },
+    {
+      "eventCity": "LANGLEY HWDC",
+      "eventCode": "C0",
+      "eventCountry": "UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND",
+      "eventTimestamp": "2026-04-02T04:54",
+      "eventType": "Processed Through Facility"
+    },
+    {
+      "eventCode": "A0",
+      "eventCountry": "UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND",
+      "eventTimestamp": "2026-04-01T19:15",
+      "eventType": "Acceptance"
+    }
+  ],
+  "uniqueTrackingID": "XXXXXXXXX",
+  "statusCode": "200",
+  "accessControl": "FREE"
+}

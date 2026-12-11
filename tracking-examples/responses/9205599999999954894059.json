@@ -1,0 +1,72 @@
+{
+  "trackingNumber": "9205599999999954894059",
+  "kahalaIndicator": false,
+  "mailClass": "Priority Mail<SUP>&reg;</SUP>",
+  "mailClassCode": "PM",
+  "mailingDate": "2026-08-24",
+  "mailType": "DM",
+  "services": [
+    "USPS Tracking<SUP>&#174;</SUP>",
+    "Up to $100 insurance included"
+  ],
+  "serviceTypeCode": "055",
+  "status": "Enroute Arrival",
+  "statusCategory": "International Transit",
+  "statusSummary": "Your item arrived in LOS ANGELES at 7:00 am on August 31, 2026.",
+  "servicesEligibility": {
+    "proofOfDeliveryEnabled": false,
+    "trackingProofOfDeliveryEnabled": false,
+    "RREEnabled": false
+  },
+  "trackingEvents": [
+    {
+      "eventCity": "LOS ANGELES",
+      "eventCode": "EA",
+      "eventTimestamp": "2026-08-31T07:00:00-07:00",
+      "eventType": "Enroute Arrival",
+      "GMTTimestamp": "2026-08-31T14:00:00Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "COLORADO SPRINGS",
+      "eventCode": "EA",
+      "eventTimestamp": "2026-08-28T09:00:00-06:00",
+      "eventType": "Enroute Arrival",
+      "GMTTimestamp": "2026-08-28T15:00:00Z",
+      "GMTOffset": "-06:00"
+    },
+    {
+      "eventCity": "AVON LAKE",
+      "eventCode": "SF",
+      "eventState": "OH",
+      "eventTimestamp": "2026-08-25T17:42:44-04:00",
+      "eventType": "Departed Post Office",
+      "eventZIPCode": "44012",
+      "GMTTimestamp": "2026-08-25T21:42:44Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCity": "AVON LAKE",
+      "eventCode": "03",
+      "eventState": "OH",
+      "eventTimestamp": "2026-08-25T15:14:53-04:00",
+      "eventType": "USPS in possession of item",
+      "eventZIPCode": "44012",
+      "GMTTimestamp": "2026-08-25T19:14:53Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCity": "LORAIN",
+      "eventCode": "GX",
+      "eventState": "OH",
+      "eventTimestamp": "2026-08-24T17:45:49-04:00",
+      "eventType": "Shipping Label Created",
+      "eventZIPCode": "44053",
+      "GMTTimestamp": "2026-08-24T21:45:49Z",
+      "GMTOffset": "-04:00"
+    }
+  ],
+  "uniqueTrackingID": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
+  "statusCode": "200",
+  "accessControl": "IP_AGREEMENT"
+}

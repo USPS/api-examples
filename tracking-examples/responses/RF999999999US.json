@@ -1,0 +1,157 @@
+{
+  "trackingNumber": "RF999999999US",
+  "kahalaIndicator": false,
+  "mailClass": "Priority Mail<SUP>&reg;</SUP>",
+  "mailClassCode": "PM",
+  "mailingDate": "2026-10-14",
+  "mailType": "MI",
+  "services": [
+    "Registered Mail<SUP>&#153;</SUP>"
+  ],
+  "serviceTypeCode": "RF",
+  "status": "Delivered, Left with Individual",
+  "statusCategory": "Delivered",
+  "statusSummary": "Your item was delivered to an individual at the address at 3:07 pm on October 30, 2026 in WICHITA, KS 67230.",
+  "servicesEligibility": {
+    "proofOfDeliveryEnabled": false,
+    "trackingProofOfDeliveryEnabled": false,
+    "RREEnabled": false
+  },
+  "trackingEvents": [
+    {
+      "eventCity": "WICHITA",
+      "eventCode": "01",
+      "eventState": "KS",
+      "eventTimestamp": "2026-10-30T15:07:53-05:00",
+      "eventType": "Delivered, Left with Individual",
+      "eventZIPCode": "67230",
+      "GMTTimestamp": "2026-10-30T20:07:53Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "WICHITA",
+      "eventCode": "07",
+      "eventState": "KS",
+      "eventTimestamp": "2026-10-30T07:54:54-05:00",
+      "eventType": "Arrived at Post Office",
+      "eventZIPCode": "67207",
+      "GMTTimestamp": "2026-10-30T12:54:54Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "WICHITA",
+      "eventCode": "RB",
+      "eventState": "KS",
+      "eventTimestamp": "2026-10-30T02:41:58-05:00",
+      "eventType": "Processing at USPS Facility",
+      "eventZIPCode": "67276",
+      "GMTTimestamp": "2026-10-30T07:41:58Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "WICHITA KS DISTRIBUTION CENTER",
+      "eventCode": "10",
+      "eventTimestamp": "2026-10-30T02:37:55-05:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-10-30T07:37:55Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "KANSAS CITY",
+      "eventCode": "RB",
+      "eventState": "MO",
+      "eventTimestamp": "2026-10-29T12:48:12-05:00",
+      "eventType": "Processing at USPS Facility",
+      "eventZIPCode": "64121",
+      "GMTTimestamp": "2026-10-29T17:48:12Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "KANSAS CITY MO DISTRIBUTION CENTER",
+      "eventCode": "10",
+      "eventTimestamp": "2026-10-29T10:50:48-05:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-10-29T15:50:48Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "JAMAICA",
+      "eventCode": "RB",
+      "eventState": "NY",
+      "eventTimestamp": "2026-10-28T16:35:58-04:00",
+      "eventType": "Processing at USPS Facility",
+      "eventZIPCode": "11430",
+      "GMTTimestamp": "2026-10-28T20:35:58Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCity": "JAMAICA NY INTERNATIONAL DISTRIBUTION CENTER",
+      "eventCode": "10",
+      "eventTimestamp": "2026-10-28T16:33:32-04:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-10-28T20:33:32Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCity": "APO",
+      "eventCode": "40",
+      "eventState": "AE",
+      "eventTimestamp": "2026-10-16T07:52:00+01:00",
+      "eventType": "Processing at USPS Facility",
+      "eventZIPCode": "09012",
+      "GMTTimestamp": "2026-10-16T06:52:00Z",
+      "GMTOffset": "+01:00"
+    },
+    {
+      "eventCity": "APO",
+      "eventCode": "35",
+      "eventState": "AE",
+      "eventTimestamp": "2026-10-16T07:13:00+01:00",
+      "eventType": "Processing at USPS Facility",
+      "eventZIPCode": "09012",
+      "GMTTimestamp": "2026-10-16T06:13:00Z",
+      "GMTOffset": "+01:00"
+    },
+    {
+      "eventCity": "APO",
+      "eventCode": "03",
+      "eventState": "AE",
+      "eventTimestamp": "2026-10-14T12:29:30+01:00",
+      "eventType": "USPS in possession of item",
+      "eventZIPCode": "09012",
+      "GMTTimestamp": "2026-10-14T11:29:30Z",
+      "GMTOffset": "+01:00"
+    },
+    {
+      "eventCity": "APO",
+      "eventCode": "10",
+      "eventState": "AE",
+      "eventTimestamp": "2026-10-14T11:39:00+01:00",
+      "eventType": "Arrived at USPS Facility",
+      "eventZIPCode": "09012",
+      "GMTTimestamp": "2026-10-14T10:39:00Z",
+      "GMTOffset": "+01:00"
+    },
+    {
+      "eventCity": "APO",
+      "eventCode": "34",
+      "eventState": "AE",
+      "eventTimestamp": "2026-10-14T11:39:00+01:00",
+      "eventType": "Processing at USPS Facility",
+      "eventZIPCode": "09012",
+      "GMTTimestamp": "2026-10-14T10:39:00Z",
+      "GMTOffset": "+01:00"
+    },
+    {
+      "eventCity": "APO",
+      "eventCode": "B1",
+      "eventTimestamp": "2026-10-14T07:40:07+01:00",
+      "eventType": "Customs Clearance",
+      "GMTTimestamp": "2026-10-14T06:40:07Z",
+      "GMTOffset": "+01:00"
+    }
+  ],
+  "uniqueTrackingID": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
+  "statusCode": "200",
+  "accessControl": "FREE"
+}

@@ -1,0 +1,136 @@
+{
+  "trackingNumber": "9212399999999941680413",
+  "kahalaIndicator": false,
+  "mailClass": "Priority Mail<SUP>&reg;</SUP>",
+  "mailClassCode": "PM",
+  "mailingDate": "2026-10-08",
+  "mailType": "DM",
+  "services": [
+    "Open and Distribute"
+  ],
+  "serviceTypeCode": "123",
+  "status": "Received at Opening Unit",
+  "statusCategory": "Delivered",
+  "statusSummary": "Your shipment was received at 4:45 am on October 15, 2026 in ELMIRA, NY 14901.",
+  "servicesEligibility": {
+    "proofOfDeliveryEnabled": false,
+    "trackingProofOfDeliveryEnabled": false,
+    "RREEnabled": false
+  },
+  "trackingEvents": [
+    {
+      "eventCity": "ELMIRA",
+      "eventCode": "41",
+      "eventState": "NY",
+      "eventTimestamp": "2026-10-15T04:45:46-04:00",
+      "eventType": "Received at Opening Unit",
+      "eventZIPCode": "14901",
+      "GMTTimestamp": "2026-10-15T08:45:46Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCity": "ELMIRA",
+      "eventCode": "AB",
+      "eventState": "NY",
+      "eventTimestamp": "2026-10-15T04:33:05-04:00",
+      "eventType": "Items Processed",
+      "eventZIPCode": "14901",
+      "GMTTimestamp": "2026-10-15T08:33:05Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCity": "ELMIRA",
+      "eventCode": "L1",
+      "eventState": "NY",
+      "eventTimestamp": "2026-10-15T04:29:16-04:00",
+      "eventType": "Departed USPS Facility",
+      "eventZIPCode": "14901",
+      "GMTTimestamp": "2026-10-15T08:29:16Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCity": "ELMIRA",
+      "eventCode": "U1",
+      "eventState": "NY",
+      "eventTimestamp": "2026-10-15T04:07:47-04:00",
+      "eventType": "USPS in possession of item",
+      "eventZIPCode": "14901",
+      "GMTTimestamp": "2026-10-15T08:07:47Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCity": "ROCHESTER NY DISTRIBUTION CENTER",
+      "eventCode": "T1",
+      "eventTimestamp": "2026-10-15T02:00:02-04:00",
+      "eventType": "Departed USPS Facility",
+      "GMTTimestamp": "2026-10-15T06:00:02Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCity": "ROCHESTER NY DISTRIBUTION CENTER",
+      "eventCode": "10",
+      "eventTimestamp": "2026-10-14T23:15:18-04:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-10-15T03:15:18Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCity": "WASHINGTON DC DISTRIBUTION CENTER",
+      "eventCode": "10",
+      "eventTimestamp": "2026-10-13T17:21:01-04:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-10-13T21:21:01Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCity": "HARRISBURG",
+      "eventCode": "10",
+      "eventState": "PA",
+      "eventTimestamp": "2026-10-11T03:24:54-04:00",
+      "eventType": "Arrived at USPS Facility",
+      "eventZIPCode": "17112",
+      "GMTTimestamp": "2026-10-11T07:24:54Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCity": "HARRISBURG PA PACKAGE SORTING CENTER",
+      "eventCode": "10",
+      "eventTimestamp": "2026-10-11T03:24:54-04:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-10-11T07:24:54Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCity": "SCRANTON PA DISTRIBUTION CENTER",
+      "eventCode": "08",
+      "eventTimestamp": "2026-10-09T18:55:23-04:00",
+      "eventType": "Processing at USPS Facility",
+      "GMTTimestamp": "2026-10-09T22:55:23Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCity": "JERSEY CITY NJ DISTRIBUTION CENTER",
+      "eventCode": "OA",
+      "eventTimestamp": "2026-10-08T17:47:07-04:00",
+      "eventType": "Accepted at USPS Facility",
+      "GMTTimestamp": "2026-10-08T21:47:07Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCity": "JERSEY CITY NJ DISTRIBUTION CENTER",
+      "eventCode": "A1",
+      "eventTimestamp": "2026-10-08T17:25:54-04:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-10-08T21:25:54Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCode": "MA",
+      "eventTimestamp": "2026-10-08",
+      "eventType": "Pre-Shipment Info Sent to USPS"
+    }
+  ],
+  "uniqueTrackingID": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
+  "statusCode": "200",
+  "accessControl": "IP_AGREEMENT"
+}

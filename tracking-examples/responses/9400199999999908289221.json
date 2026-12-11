@@ -1,0 +1,118 @@
+{
+  "trackingNumber": "9400199999999908289221",
+  "kahalaIndicator": false,
+  "mailClass": "USPS Ground Advantage<SUP>&#153;</SUP>",
+  "mailClassCode": "FC",
+  "mailingDate": "2026-10-20",
+  "mailType": "DM",
+  "services": [
+    "USPS Tracking<SUP>&#174;</SUP>",
+    "Up to $100 insurance included"
+  ],
+  "serviceTypeCode": "001",
+  "status": "Tendered to Military for Final Delivery",
+  "statusCategory": "Delivered to Agent",
+  "statusSummary": "Your item has been tendered to the military in LOS ANGELES, CA 90007 on October 21, 2026 at 4:18 pm for final delivery.",
+  "servicesEligibility": {
+    "proofOfDeliveryEnabled": false,
+    "trackingProofOfDeliveryEnabled": false,
+    "RREEnabled": false
+  },
+  "trackingEvents": [
+    {
+      "eventCity": "LOS ANGELES",
+      "eventCode": "45",
+      "eventState": "CA",
+      "eventTimestamp": "2026-10-21T16:18:20-07:00",
+      "eventType": "Tendered to Military for Final Delivery",
+      "eventZIPCode": "90007",
+      "GMTTimestamp": "2026-10-21T23:18:20Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "LOS ANGELES",
+      "eventCode": "OF",
+      "eventState": "CA",
+      "eventTimestamp": "2026-10-21T07:53:40-07:00",
+      "eventType": "Out for Delivery",
+      "eventZIPCode": "90007",
+      "GMTTimestamp": "2026-10-21T14:53:40Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "LOS ANGELES",
+      "eventCode": "07",
+      "eventState": "CA",
+      "eventTimestamp": "2026-10-21T07:42:40-07:00",
+      "eventType": "Arrived at Post Office",
+      "eventZIPCode": "90007",
+      "GMTTimestamp": "2026-10-21T14:42:40Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "LOS ANGELES",
+      "eventCode": "A1",
+      "eventState": "CA",
+      "eventTimestamp": "2026-10-21T06:30:34-07:00",
+      "eventType": "Arrived at USPS Facility",
+      "eventZIPCode": "90007",
+      "GMTTimestamp": "2026-10-21T13:30:34Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "LOS ANGELES CA DISTRIBUTION CENTER",
+      "eventCode": "T1",
+      "eventTimestamp": "2026-10-21T06:05:38-07:00",
+      "eventType": "Departed USPS Facility",
+      "GMTTimestamp": "2026-10-21T13:05:38Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "LOS ANGELES CA DISTRIBUTION CENTER",
+      "eventCode": "A1",
+      "eventTimestamp": "2026-10-20T19:52:33-07:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-10-21T02:52:33Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "CITY OF INDUSTRY CA DISTRIBUTION CENTER",
+      "eventCode": "T1",
+      "eventTimestamp": "2026-10-20T19:05:06-07:00",
+      "eventType": "Departed USPS Facility",
+      "GMTTimestamp": "2026-10-21T02:05:06Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "CITY OF INDUSTRY CA DISTRIBUTION CENTER",
+      "eventCode": "10",
+      "eventTimestamp": "2026-10-20T17:31:51-07:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-10-21T00:31:51Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "SANTA FE SPRINGS",
+      "eventCode": "OA",
+      "eventState": "CA",
+      "eventTimestamp": "2026-10-20T16:16:51-07:00",
+      "eventType": "Accepted at USPS Facility",
+      "eventZIPCode": "90670",
+      "GMTTimestamp": "2026-10-20T23:16:51Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "SANTA FE SPRINGS",
+      "eventCode": "GX",
+      "eventState": "CA",
+      "eventTimestamp": "2026-10-20T03:56:13-07:00",
+      "eventType": "Shipping Label Created",
+      "eventZIPCode": "90670",
+      "GMTTimestamp": "2026-10-20T10:56:13Z",
+      "GMTOffset": "-07:00"
+    }
+  ],
+  "uniqueTrackingID": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
+  "statusCode": "200",
+  "accessControl": "IP_AGREEMENT"
+}

@@ -1,0 +1,192 @@
+{
+  "trackingNumber": "9505599999999987963349",
+  "kahalaIndicator": false,
+  "mailClass": "Priority Mail<SUP>&reg;</SUP>",
+  "mailClassCode": "PM",
+  "mailingDate": "2026-10-14",
+  "mailType": "DM",
+  "services": [
+    "USPS Tracking<SUP>&#174;</SUP>",
+    "Up to $100 insurance included"
+  ],
+  "serviceTypeCode": "055",
+  "status": "Arrived at USPS Facility",
+  "statusCategory": "On the Way",
+  "statusSummary": "Your item arrived at our BATON ROUGE LA PROCESSING CENTER destination facility on October 20, 2026 at 3:27 am. The item is currently in transit to the destination.",
+  "servicesEligibility": {
+    "proofOfDeliveryEnabled": false,
+    "trackingProofOfDeliveryEnabled": false,
+    "RREEnabled": false
+  },
+  "trackingEvents": [
+    {
+      "eventCity": "BATON ROUGE LA PROCESSING CENTER",
+      "eventCode": "10",
+      "eventTimestamp": "2026-10-20T03:27:00-05:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-10-20T08:27:00Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "NEW IBERIA",
+      "eventCode": "09",
+      "eventState": "LA",
+      "eventTimestamp": "2026-10-19T11:55:00-05:00",
+      "eventType": "Returned to Sender",
+      "GMTTimestamp": "2026-10-19T16:55:00Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCode": "04",
+      "eventTimestamp": "2026-10-19T11:01:44-05:00",
+      "eventType": "Refused",
+      "eventZIPCode": "70100",
+      "GMTTimestamp": "2026-10-19T16:01:44Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "NEW IBERIA",
+      "eventCode": "59",
+      "eventState": "LA",
+      "eventTimestamp": "2026-10-19T07:26:00-05:00",
+      "eventType": "Out for Delivery",
+      "eventZIPCode": "70560",
+      "GMTTimestamp": "2026-10-19T12:26:00Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCode": "10",
+      "eventTimestamp": "2026-10-17T22:17",
+      "eventType": "Arrived at USPS Facility"
+    },
+    {
+      "eventCity": "BATON ROUGE LA PROCESSING CENTER",
+      "eventCode": "10",
+      "eventTimestamp": "2026-10-17T03:51:00-05:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-10-17T08:51:00Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "LAKE CHARLES",
+      "eventCode": "FD",
+      "eventState": "LA",
+      "eventZIPCode": "70601"
+    },
+    {
+      "eventCode": "08",
+      "eventTimestamp": "2026-10-16T08:33",
+      "eventType": "Processing at USPS Facility"
+    },
+    {
+      "eventCity": "LAKE CHARLES",
+      "eventCode": "08",
+      "eventState": "LA",
+      "eventTimestamp": "2026-10-16T08:33:00-05:00",
+      "eventType": "Processing at USPS Facility",
+      "eventZIPCode": "70601",
+      "GMTTimestamp": "2026-10-16T13:33:00Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "NEW IBERIA",
+      "eventCode": "OF",
+      "eventState": "LA",
+      "eventTimestamp": "2026-10-16T07:02:32-05:00",
+      "eventType": "Out for Delivery",
+      "eventZIPCode": "70560",
+      "GMTTimestamp": "2026-10-16T12:02:32Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "NEW IBERIA",
+      "eventCode": "07",
+      "eventState": "LA",
+      "eventTimestamp": "2026-10-16T06:51:32-05:00",
+      "eventType": "Arrived at Post Office",
+      "eventZIPCode": "70560",
+      "GMTTimestamp": "2026-10-16T11:51:32Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "NEW IBERIA",
+      "eventCode": "U1",
+      "eventState": "LA",
+      "eventTimestamp": "2026-10-16T04:01:39-05:00",
+      "eventType": "Arrived at USPS Facility",
+      "eventZIPCode": "70560",
+      "GMTTimestamp": "2026-10-16T09:01:39Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "LAFAYETTE LA DISTRIBUTION CENTER",
+      "eventCode": "T1",
+      "eventTimestamp": "2026-10-16T03:11:20-05:00",
+      "eventType": "Departed USPS Facility",
+      "GMTTimestamp": "2026-10-16T08:11:20Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "LAFAYETTE LA DISTRIBUTION CENTER",
+      "eventCode": "A1",
+      "eventTimestamp": "2026-10-16T01:47:42-05:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-10-16T06:47:42Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCode": "TL",
+      "eventTimestamp": "2026-10-16T00:49:17-05:00",
+      "eventType": "In Transit to Next Facility",
+      "GMTTimestamp": "2026-10-16T05:49:17Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "BATON ROUGE LA PROCESSING CENTER",
+      "eventCode": "T1",
+      "eventTimestamp": "2026-10-16T00:27:15-05:00",
+      "eventType": "Departed USPS Facility",
+      "GMTTimestamp": "2026-10-16T05:27:15Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "BATON ROUGE LA PROCESSING CENTER",
+      "eventCode": "10",
+      "eventTimestamp": "2026-10-15T22:45:34-05:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-10-16T03:45:34Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "LOS ANGELES CA DISTRIBUTION CENTER",
+      "eventCode": "10",
+      "eventTimestamp": "2026-10-14T22:32:16-07:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-10-15T05:32:16Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "PARAMOUNT",
+      "eventCode": "SF",
+      "eventState": "CA",
+      "eventTimestamp": "2026-10-14T13:34:42-07:00",
+      "eventType": "Departed Post Office",
+      "eventZIPCode": "90723",
+      "GMTTimestamp": "2026-10-14T20:34:42Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "PARAMOUNT",
+      "eventCode": "03",
+      "eventState": "CA",
+      "eventTimestamp": "2026-10-14T11:45:59-07:00",
+      "eventType": "USPS in possession of item",
+      "eventZIPCode": "90723",
+      "GMTTimestamp": "2026-10-14T18:45:59Z",
+      "GMTOffset": "-07:00"
+    }
+  ],
+  "uniqueTrackingID": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
+  "statusCode": "200",
+  "accessControl": "FREE"
+}

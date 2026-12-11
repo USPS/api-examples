@@ -1,0 +1,194 @@
+{
+  "trackingNumber": "9400199999999925859432",
+  "kahalaIndicator": false,
+  "mailClass": "USPS Ground Advantage<SUP>&#153;</SUP>",
+  "mailClassCode": "FC",
+  "mailingDate": "2026-09-15",
+  "mailType": "DM",
+  "services": [
+    "USPS Tracking<SUP>&#174;</SUP>",
+    "Up to $100 insurance included"
+  ],
+  "serviceTypeCode": "001",
+  "status": "Delivered, In/At Mailbox",
+  "statusCategory": "Delivered",
+  "statusSummary": "Your item was delivered in or at the mailbox at 11:04 am on September 21, 2026 in FOUNTAIN VALLEY, CA 92708.",
+  "servicesEligibility": {
+    "proofOfDeliveryEnabled": false,
+    "trackingProofOfDeliveryEnabled": false,
+    "RREEnabled": false
+  },
+  "trackingEvents": [
+    {
+      "eventCity": "FOUNTAIN VALLEY",
+      "eventCode": "01",
+      "eventState": "CA",
+      "eventTimestamp": "2026-09-21T11:04:13-07:00",
+      "eventType": "Delivered, In/At Mailbox",
+      "eventZIPCode": "92708",
+      "GMTTimestamp": "2026-09-21T18:04:13Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "FOUNTAIN VALLEY",
+      "eventCode": "53",
+      "eventState": "CA",
+      "eventTimestamp": "2026-09-19T19:39:34-07:00",
+      "eventType": "Receptacle Blocked",
+      "eventZIPCode": "92708",
+      "GMTTimestamp": "2026-09-20T02:39:34Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "FOUNTAIN VALLEY",
+      "eventCode": "OF",
+      "eventState": "CA",
+      "eventTimestamp": "2026-09-19T07:07:18-07:00",
+      "eventType": "Out for Delivery",
+      "eventZIPCode": "92708",
+      "GMTTimestamp": "2026-09-19T14:07:18Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "FOUNTAIN VALLEY",
+      "eventCode": "07",
+      "eventState": "CA",
+      "eventTimestamp": "2026-09-19T06:56:18-07:00",
+      "eventType": "Arrived at Post Office",
+      "eventZIPCode": "92728",
+      "GMTTimestamp": "2026-09-19T13:56:18Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "FOUNTAIN VALLEY",
+      "eventCode": "U1",
+      "eventState": "CA",
+      "eventTimestamp": "2026-09-18T18:08:07-07:00",
+      "eventType": "Arrived at USPS Facility",
+      "eventZIPCode": "92728",
+      "GMTTimestamp": "2026-09-19T01:08:07Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "SANTA ANA CA DISTRIBUTION CENTER",
+      "eventCode": "T1",
+      "eventTimestamp": "2026-09-18T18:07:59-07:00",
+      "eventType": "Departed USPS Facility",
+      "GMTTimestamp": "2026-09-19T01:07:59Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "SANTA ANA CA DISTRIBUTION CENTER",
+      "eventCode": "A1",
+      "eventTimestamp": "2026-09-18T13:35:47-07:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-09-18T20:35:47Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "ANAHEIM CA DISTRIBUTION CENTER",
+      "eventCode": "T1",
+      "eventTimestamp": "2026-09-18T12:55:38-07:00",
+      "eventType": "Departed USPS Facility",
+      "GMTTimestamp": "2026-09-18T19:55:38Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "ANAHEIM CA DISTRIBUTION CENTER",
+      "eventCode": "A1",
+      "eventTimestamp": "2026-09-18T08:08:01-07:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-09-18T15:08:01Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCode": "TL",
+      "eventTimestamp": "2026-09-18T04:36:00-07:00",
+      "eventType": "In Transit to Next Facility",
+      "GMTTimestamp": "2026-09-18T11:36:00Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCode": "TL",
+      "eventTimestamp": "2026-09-18T00:40:32-07:00",
+      "eventType": "In Transit to Next Facility",
+      "GMTTimestamp": "2026-09-18T07:40:32Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "AVONDALE",
+      "eventCode": "T1",
+      "eventState": "AZ",
+      "eventTimestamp": "2026-09-17T21:50:08-07:00",
+      "eventType": "Departed USPS Facility",
+      "eventZIPCode": "85323",
+      "GMTTimestamp": "2026-09-18T04:50:08Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "AVONDALE",
+      "eventCode": "A1",
+      "eventState": "AZ",
+      "eventTimestamp": "2026-09-17T12:11:45-07:00",
+      "eventType": "Arrived at USPS Facility",
+      "eventZIPCode": "85323",
+      "GMTTimestamp": "2026-09-17T19:11:45Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCode": "TL",
+      "eventTimestamp": "2026-09-17T05:43:04-05:00",
+      "eventType": "In Transit to Next Facility",
+      "GMTTimestamp": "2026-09-17T10:43:04Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCode": "TL",
+      "eventTimestamp": "2026-09-16T15:48:34-05:00",
+      "eventType": "In Transit to Next Facility",
+      "GMTTimestamp": "2026-09-16T20:48:34Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "GASTONIA",
+      "eventCode": "T1",
+      "eventState": "NC",
+      "eventTimestamp": "2026-09-16T04:30:31-04:00",
+      "eventType": "Departed USPS Facility",
+      "eventZIPCode": "28054",
+      "GMTTimestamp": "2026-09-16T08:30:31Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCity": "CHARLOTTE NC DISTRIBUTION CENTER",
+      "eventCode": "10",
+      "eventTimestamp": "2026-09-15T23:44:26-04:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-09-16T03:44:26Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCity": "KANNAPOLIS",
+      "eventCode": "OA",
+      "eventState": "NC",
+      "eventTimestamp": "2026-09-15T22:29:26-04:00",
+      "eventType": "Accepted at USPS Facility",
+      "eventZIPCode": "28083",
+      "GMTTimestamp": "2026-09-16T02:29:26Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCity": "KANNAPOLIS",
+      "eventCode": "GX",
+      "eventState": "NC",
+      "eventTimestamp": "2026-09-15T06:38:40-04:00",
+      "eventType": "Shipping Label Created",
+      "eventZIPCode": "28083",
+      "GMTTimestamp": "2026-09-15T10:38:40Z",
+      "GMTOffset": "-04:00"
+    }
+  ],
+  "uniqueTrackingID": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
+  "statusCode": "200",
+  "accessControl": "IP_AGREEMENT"
+}

@@ -1,0 +1,138 @@
+{
+  "trackingNumber": "9202099999999932072205",
+  "kahalaIndicator": false,
+  "mailClass": "USPS Ground Advantage<SUP>&#153;</SUP>",
+  "mailClassCode": "FC",
+  "mailingDate": "2026-10-28",
+  "mailType": "MI",
+  "services": [
+    "USPS Tracking<SUP>&#174;</SUP>",
+    "Up to $100 insurance included"
+  ],
+  "serviceTypeCode": "020",
+  "status": "Delivered, Individual Picked Up at Post Office",
+  "statusCategory": "Delivered",
+  "statusSummary": "Your item was picked up at the post office at 9:23 am on November 4, 2026 in AMERICAN FORK, UT 84003.",
+  "servicesEligibility": {
+    "proofOfDeliveryEnabled": false,
+    "trackingProofOfDeliveryEnabled": false,
+    "RREEnabled": false
+  },
+  "trackingEvents": [
+    {
+      "eventCity": "AMERICAN FORK",
+      "eventCode": "01",
+      "eventState": "UT",
+      "eventTimestamp": "2026-11-04T09:23:29-07:00",
+      "eventType": "Delivered, Individual Picked Up at Post Office",
+      "eventZIPCode": "84003",
+      "GMTTimestamp": "2026-11-04T16:23:29Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "AMERICAN FORK",
+      "eventCode": "07",
+      "eventState": "UT",
+      "eventTimestamp": "2026-11-03T21:38:43-07:00",
+      "eventType": "Arrived at Post Office",
+      "eventZIPCode": "84003",
+      "GMTTimestamp": "2026-11-04T04:38:43Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "SALT LAKE CITY UT DISTRIBUTION CENTER",
+      "eventCode": "10",
+      "eventTimestamp": "2026-11-03T20:45:06-07:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-11-04T03:45:06Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "BELL GARDENS",
+      "eventCode": "10",
+      "eventState": "CA",
+      "eventTimestamp": "2026-11-02T06:12:58-08:00",
+      "eventType": "Arrived at USPS Facility",
+      "eventZIPCode": "90205",
+      "GMTTimestamp": "2026-11-02T14:12:58Z",
+      "GMTOffset": "-08:00"
+    },
+    {
+      "eventCity": "Los Angeles",
+      "eventCode": "AH",
+      "eventCountry": "UNITED STATES",
+      "eventTimestamp": "2026-11-02T01:06",
+      "eventType": "Departed"
+    },
+    {
+      "eventCity": "Seoul",
+      "eventCode": "AT",
+      "eventCountry": "KOREA  REPUBLIC OF",
+      "eventTimestamp": "2026-10-30T18:43",
+      "eventType": "Departed"
+    },
+    {
+      "eventCity": "Seattle",
+      "eventCode": "AT",
+      "eventCountry": "UNITED STATES",
+      "eventTimestamp": "2026-10-30T17:38",
+      "eventType": "Departed"
+    },
+    {
+      "eventCity": "Seattle",
+      "eventCode": "AF",
+      "eventCountry": "UNITED STATES",
+      "eventTimestamp": "2026-10-30T14:06",
+      "eventType": "Departed"
+    },
+    {
+      "eventCity": "Seoul",
+      "eventCode": "AT",
+      "eventCountry": "KOREA  REPUBLIC OF",
+      "eventTimestamp": "2026-10-29T18:47",
+      "eventType": "Departed"
+    },
+    {
+      "eventCity": "Seoul",
+      "eventCode": "AP",
+      "eventCountry": "KOREA  REPUBLIC OF",
+      "eventTimestamp": "2026-10-29T10:41",
+      "eventType": "Arrived"
+    },
+    {
+      "eventCity": "APO",
+      "eventCode": "DD",
+      "eventTimestamp": "2026-10-29T09:10:08-08:00",
+      "eventType": "Processed Through USPS Facility",
+      "GMTTimestamp": "2026-10-29T17:10:08Z",
+      "GMTOffset": "-08:00"
+    },
+    {
+      "eventCity": "APO",
+      "eventCode": "10",
+      "eventState": "AP",
+      "eventTimestamp": "2026-10-29T06:36",
+      "eventType": "Arrived at USPS Facility",
+      "eventZIPCode": "96273"
+    },
+    {
+      "eventCity": "APO",
+      "eventCode": "BB",
+      "eventTimestamp": "2026-10-28T16:56:55-08:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-10-29T00:56:55Z",
+      "GMTOffset": "-08:00"
+    },
+    {
+      "eventCity": "APO",
+      "eventCode": "03",
+      "eventState": "AP",
+      "eventTimestamp": "2026-10-28T07:55:40.627",
+      "eventType": "USPS in possession of item",
+      "eventZIPCode": "96273"
+    }
+  ],
+  "uniqueTrackingID": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
+  "statusCode": "200",
+  "accessControl": "IP_AGREEMENT"
+}

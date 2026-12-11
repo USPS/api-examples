@@ -1,0 +1,122 @@
+{
+  "trackingNumber": "9405599999999954179962",
+  "kahalaIndicator": false,
+  "mailClass": "Priority Mail<SUP>&reg;</SUP>",
+  "mailClassCode": "PM",
+  "mailingDate": "2026-10-10",
+  "mailType": "DM",
+  "services": [
+    "USPS Tracking<SUP>&#174;</SUP>",
+    "Up to $100 insurance included"
+  ],
+  "serviceTypeCode": "055",
+  "status": "Arrived at USPS Facility",
+  "statusCategory": "On the Way",
+  "statusSummary": "Your item arrived at our FAIRBANKS, AK 99709 facility on October 22, 2026 at 2:30 am.",
+  "servicesEligibility": {
+    "proofOfDeliveryEnabled": false,
+    "trackingProofOfDeliveryEnabled": false,
+    "RREEnabled": false
+  },
+  "trackingEvents": [
+    {
+      "eventCity": "FAIRBANKS",
+      "eventCode": "AE",
+      "eventState": "AK",
+      "eventTimestamp": "2026-10-22T02:30:00-08:00",
+      "eventType": "Arrived at USPS Facility",
+      "eventZIPCode": "99709",
+      "GMTTimestamp": "2026-10-22T10:30:00Z",
+      "GMTOffset": "-08:00"
+    },
+    {
+      "eventCode": "MS",
+      "eventTimestamp": "2026-10-21T14:51:00-08:00",
+      "eventType": "Arrived at Wrong Facility; Sent to Correct Destination",
+      "GMTTimestamp": "2026-10-21T22:51:00Z",
+      "GMTOffset": "-08:00"
+    },
+    {
+      "eventCode": "VF",
+      "eventTimestamp": "2026-10-21",
+      "eventType": "Reminder to Schedule Redelivery of your item"
+    },
+    {
+      "eventCity": "HEALY",
+      "eventCode": "14",
+      "eventState": "AK",
+      "eventTimestamp": "2026-10-16T09:15:38-08:00",
+      "eventType": "Available for Pickup",
+      "eventZIPCode": "99743",
+      "GMTTimestamp": "2026-10-16T17:15:38Z",
+      "GMTOffset": "-08:00"
+    },
+    {
+      "eventCity": "HEALY",
+      "eventCode": "OF",
+      "eventState": "AK",
+      "eventTimestamp": "2026-10-16T08:22:16-08:00",
+      "eventType": "Out for Delivery",
+      "eventZIPCode": "99743",
+      "GMTTimestamp": "2026-10-16T16:22:16Z",
+      "GMTOffset": "-08:00"
+    },
+    {
+      "eventCity": "HEALY",
+      "eventCode": "07",
+      "eventState": "AK",
+      "eventTimestamp": "2026-10-16T08:11:16-08:00",
+      "eventType": "Arrived at Post Office",
+      "eventZIPCode": "99743",
+      "GMTTimestamp": "2026-10-16T16:11:16Z",
+      "GMTOffset": "-08:00"
+    },
+    {
+      "eventCity": "ANCHORAGE AK DISTRIBUTION CENTER",
+      "eventCode": "10",
+      "eventTimestamp": "2026-10-15T15:39:33-08:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-10-15T23:39:33Z",
+      "GMTOffset": "-08:00"
+    },
+    {
+      "eventCity": "ANAHEIM CA DISTRIBUTION CENTER",
+      "eventCode": "T1",
+      "eventTimestamp": "2026-10-13T20:06:04-07:00",
+      "eventType": "Departed USPS Facility",
+      "GMTTimestamp": "2026-10-14T03:06:04Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "ANAHEIM CA DISTRIBUTION CENTER",
+      "eventCode": "10",
+      "eventTimestamp": "2026-10-13T18:09:59-07:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-10-14T01:09:59Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "HUNTINGTON BEACH",
+      "eventCode": "OA",
+      "eventState": "CA",
+      "eventTimestamp": "2026-10-13T16:54:59-07:00",
+      "eventType": "Accepted at USPS Facility",
+      "eventZIPCode": "92648",
+      "GMTTimestamp": "2026-10-13T23:54:59Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "HUNTINGTON BEACH",
+      "eventCode": "GX",
+      "eventState": "CA",
+      "eventTimestamp": "2026-10-10T23:12:02-07:00",
+      "eventType": "Shipping Label Created",
+      "eventZIPCode": "92648",
+      "GMTTimestamp": "2026-10-11T06:12:02Z",
+      "GMTOffset": "-07:00"
+    }
+  ],
+  "uniqueTrackingID": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
+  "statusCode": "200",
+  "accessControl": "IP_AGREEMENT"
+}

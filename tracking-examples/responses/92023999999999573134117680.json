@@ -1,0 +1,97 @@
+{
+  "trackingNumber": "92023999999999573134117680",
+  "kahalaIndicator": false,
+  "mailingDate": "2026-09-28",
+  "mailType": "DM",
+  "services": [
+    "Return Service",
+    "Up to $100 insurance included"
+  ],
+  "serviceTypeCode": "023",
+  "status": "Delivered by Agent to Merchant",
+  "statusCategory": "Delivered to Agent",
+  "statusSummary": "Your item was delivered by an agent to a merchant at 4:00 pm on October 11, 2026 in PINEY FLATS, TN 37686.",
+  "servicesEligibility": {
+    "proofOfDeliveryEnabled": false,
+    "trackingProofOfDeliveryEnabled": false,
+    "RREEnabled": false
+  },
+  "trackingEvents": [
+    {
+      "eventCity": "PINEY FLATS",
+      "eventCode": "86",
+      "eventState": "TN",
+      "eventTimestamp": "2026-10-11T16:00:00-04:00",
+      "eventType": "Delivered by Agent to Merchant",
+      "eventZIPCode": "37686",
+      "GMTTimestamp": "2026-10-11T20:00:00Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCity": "ROCK HILL",
+      "eventCode": "85",
+      "eventState": "SC",
+      "eventTimestamp": "2026-10-10T13:17:43-04:00",
+      "eventType": "Departed Agent Facility",
+      "eventZIPCode": "29730",
+      "GMTTimestamp": "2026-10-10T17:17:43Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCity": "COLUMBUS OH DISTRIBUTION CENTER",
+      "eventCode": "10",
+      "eventTimestamp": "2026-10-06T13:41:04-04:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-10-06T17:41:04Z",
+      "GMTOffset": "-04:00"
+    },
+    {
+      "eventCode": "F5",
+      "eventTimestamp": "2026-10-06T07:25:23-05:00",
+      "eventType": "Delayed, in transit to destination",
+      "GMTTimestamp": "2026-10-06T12:25:23Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "PHOENIX",
+      "eventCode": "42",
+      "eventState": "AZ",
+      "eventTimestamp": "2026-10-01T12:31:03-07:00",
+      "eventType": "Processing at USPS Facility",
+      "eventZIPCode": "85043",
+      "GMTTimestamp": "2026-10-01T19:31:03Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "PHOENIX",
+      "eventCode": "77",
+      "eventState": "AZ",
+      "eventTimestamp": "2026-10-01T00:37:47-07:00",
+      "eventType": "Available for Pickup at Processing Facility",
+      "eventZIPCode": "85043",
+      "GMTTimestamp": "2026-10-01T07:37:47Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "PHOENIX AZ DISTRIBUTION CENTER",
+      "eventCode": "10",
+      "eventTimestamp": "2026-09-28T19:49:58-07:00",
+      "eventType": "Arrived at USPS Facility",
+      "GMTTimestamp": "2026-09-29T02:49:58Z",
+      "GMTOffset": "-07:00"
+    },
+    {
+      "eventCity": "SUN CITY",
+      "eventCode": "03",
+      "eventState": "AZ",
+      "eventTimestamp": "2026-09-28T10:16:33-07:00",
+      "eventType": "USPS in possession of item",
+      "eventZIPCode": "85351",
+      "GMTTimestamp": "2026-09-28T17:16:33Z",
+      "GMTOffset": "-07:00"
+    }
+  ],
+  "uniqueTrackingID": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
+  "statusCode": "200",
+  "accessControl": "IP_AGREEMENT"
+}

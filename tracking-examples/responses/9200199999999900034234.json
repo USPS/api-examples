@@ -1,0 +1,76 @@
+{
+  "trackingNumber": "9200199999999900034234",
+  "kahalaIndicator": false,
+  "mailClass": "USPS Ground Advantage<SUP>&#153;</SUP>",
+  "mailClassCode": "FC",
+  "mailingDate": "2026-10-30",
+  "mailType": "DM",
+  "services": [
+    "USPS Tracking<SUP>&#174;</SUP>",
+    "Up to $100 insurance included"
+  ],
+  "serviceTypeCode": "001",
+  "status": "Departed Shipping Partner Facility",
+  "statusCategory": "USPS Awaiting Item",
+  "statusSummary": "Your item departed a shipping partner facility at 4:32 pm on November 4, 2026 in ANCHORAGE, AK 99502. A delivery date will be provided when USPS receives the package.",
+  "servicesEligibility": {
+    "proofOfDeliveryEnabled": false,
+    "trackingProofOfDeliveryEnabled": false,
+    "RREEnabled": false
+  },
+  "trackingEvents": [
+    {
+      "eventCity": "ANCHORAGE",
+      "eventCode": "82",
+      "eventState": "AK",
+      "eventTimestamp": "2026-11-04T16:32:00-09:00",
+      "eventType": "Departed Shipping Partner Facility",
+      "eventZIPCode": "99502",
+      "GMTTimestamp": "2026-11-05T01:32:00Z",
+      "GMTOffset": "-09:00"
+    },
+    {
+      "eventCity": "ANCHORAGE",
+      "eventCode": "81",
+      "eventState": "AK",
+      "eventTimestamp": "2026-11-04T11:26:09-09:00",
+      "eventType": "Arrived Shipping Partner Facility",
+      "eventZIPCode": "99502",
+      "GMTTimestamp": "2026-11-04T20:26:09Z",
+      "GMTOffset": "-09:00"
+    },
+    {
+      "eventCity": "HEBRON",
+      "eventCode": "82",
+      "eventState": "KY",
+      "eventTimestamp": "2026-11-03T15:28:00-05:00",
+      "eventType": "Departed Shipping Partner Facility",
+      "eventZIPCode": "41048",
+      "GMTTimestamp": "2026-11-03T20:28:00Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "HEBRON",
+      "eventCode": "81",
+      "eventState": "KY",
+      "eventTimestamp": "2026-11-03T13:52:03-05:00",
+      "eventType": "Arrived Shipping Partner Facility",
+      "eventZIPCode": "41048",
+      "GMTTimestamp": "2026-11-03T18:52:03Z",
+      "GMTOffset": "-05:00"
+    },
+    {
+      "eventCity": "ELK GROVE VILLAGE",
+      "eventCode": "89",
+      "eventState": "IL",
+      "eventTimestamp": "2026-10-30T18:52:04-05:00",
+      "eventType": "Merchant Order Receipt Notification",
+      "eventZIPCode": "60007",
+      "GMTTimestamp": "2026-10-30T23:52:04Z",
+      "GMTOffset": "-05:00"
+    }
+  ],
+  "uniqueTrackingID": "XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
+  "statusCode": "200",
+  "accessControl": "IP_AGREEMENT"
+}
